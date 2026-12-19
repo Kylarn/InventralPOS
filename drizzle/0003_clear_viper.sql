@@ -1,0 +1,1 @@
+ALTER TABLE `sales` ADD `paymentMethod` enum('cash','card','mobile_money') DEFAULT 'cash' NOT NULL;
